@@ -1,0 +1,11 @@
+# Purpose: keep local tooling files and build packages out of the repo.
+
+# Claude Code settings and memory
+.claude/
+CLAUDE.md
+
+# Packaged theme zips for addons.mozilla.org
+*.zip
+
+# macOS clutter
+.DS_Store

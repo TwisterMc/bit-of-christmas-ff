@@ -1,0 +1,141 @@
+{
+  "manifest_version": 3,
+  "name": "Bit of Christmas",
+  "version": "1.0",
+  "description": "A cranberry and pine, red and green, theme for Firefox Nova, with soft holiday glows.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bit-of-christmas@twistermc.theme",
+      "strict_min_version": "156.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#FBF6EE",
+      "frame_inactive": "#EFE8DD",
+      "toolbar": "#FFFFFF4D",
+      "toolbar_text": "#24140F",
+      "icons": "#1B5C3C",
+      "icons_attention": "#C8102E",
+      "toolbar_top_separator": "#00000000",
+      "toolbar_bottom_separator": "#E6D8C6",
+      "toolbar_vertical_separator": "#EADFD0",
+      "tab_selected": "#FFFFFF",
+      "tab_text": "#24140F",
+      "tab_background_text": "#24140F",
+      "tab_line": "#C8102E",
+      "tab_loading": "#C8102E",
+      "tab_background_separator": "#00000029",
+      "toolbar_field": "#FFFFFF",
+      "toolbar_field_text": "#24140F",
+      "toolbar_field_border": "#00000024",
+      "toolbar_field_focus": "#FFFFFF",
+      "toolbar_field_text_focus": "#24140F",
+      "toolbar_field_border_focus": "#C8102E",
+      "popup_highlight": "#C8102E",
+      "popup_highlight_text": "#FFFFFF",
+      "sidebar": "#FFFFFF",
+      "sidebar_text": "#24140F",
+      "sidebar_border": "#E6D8C6",
+      "button_background_hover": "#1E7A4C26",
+      "button_background_active": "#1E7A4C4D",
+      "ntp_background": "#FBF6EE"
+    },
+    "images": {
+      "additional_backgrounds": [
+        {
+          "radial-gradient": "ellipse 1100px 320px at 0% 0%, #E23A4F40 0%, #E23A4F00 100%"
+        },
+        {
+          "radial-gradient": "ellipse 1300px 360px at 100% 0%, #1E7A4C40 0%, #1E7A4C00 100%"
+        },
+        {
+          "linear-gradient": "to bottom, #FBF6EE 0%, #F6EFE4 100%"
+        }
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "left top",
+        "left top",
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat"
+      ],
+      "additional_backgrounds_size": [
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "backgrounds_area": "window"
+    }
+  },
+  "dark_theme": {
+    "colors": {
+      "frame": "#111A15",
+      "frame_inactive": "#0B110E",
+      "toolbar": "#00000033",
+      "toolbar_text": "#F4EEE6",
+      "icons": "#F4EEE6",
+      "icons_attention": "#FF5A6E",
+      "toolbar_bottom_separator": "#2A3A31",
+      "toolbar_vertical_separator": "#22302A",
+      "tab_selected": "#1D2A23",
+      "tab_text": "#F4EEE6",
+      "tab_background_text": "#F4EEE6",
+      "tab_line": "#FFFFFFB3",
+      "tab_loading": "#FF5A6E",
+      "toolbar_field": "#111A15",
+      "toolbar_field_text": "#F4EEE6",
+      "toolbar_field_border": "#2A3A31",
+      "toolbar_field_focus": "#1D2A23",
+      "toolbar_field_text_focus": "#F4EEE6",
+      "toolbar_field_border_focus": "#FF5A6E",
+      "popup_highlight": "#C8102E",
+      "popup_highlight_text": "#FFFFFF",
+      "sidebar": "#111A15",
+      "sidebar_text": "#F4EEE6",
+      "sidebar_border": "#2A3A31",
+      "button_background_hover": "#4FBF8559",
+      "button_background_active": "#4FBF858C",
+      "ntp_background": "#111A15"
+    },
+    "images": {
+      "additional_backgrounds": [
+        {
+          "radial-gradient": "ellipse 1100px 320px at 0% 0%, #C8102E59 0%, #C8102E00 100%"
+        },
+        {
+          "radial-gradient": "ellipse 1300px 360px at 100% 0%, #2FA36B40 0%, #2FA36B00 100%"
+        },
+        {
+          "linear-gradient": "to bottom, #14201A 0%, #0F1712 100%"
+        }
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "left top",
+        "left top",
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat"
+      ],
+      "additional_backgrounds_size": [
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "backgrounds_area": "window"
+    }
+  }
+}
